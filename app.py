@@ -95,7 +95,7 @@ def fetch_player_info(uid, region):
             "message": f"Invalid region. Supported: {', '.join(sorted(ALLOWED_REGIONS))}"
         }
 
-    api_url = f"https://infoooooo-v6v5.vercel.app/accinfo?uid={uid}"
+    api_url = f"https://infoooooo-v6v5.vercel.app/accinfo?uid={uid}&key=STARGMR"
     max_retries = 2
     timeout = 30
 
